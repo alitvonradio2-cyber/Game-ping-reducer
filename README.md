@@ -1,0 +1,1 @@
+Ping reduce project (test mode)
